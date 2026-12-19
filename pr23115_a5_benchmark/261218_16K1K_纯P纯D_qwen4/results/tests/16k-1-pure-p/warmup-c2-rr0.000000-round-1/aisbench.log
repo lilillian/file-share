@@ -1,0 +1,116 @@
+CMD: ["/usr/local/python3.12.13/bin/python3", "-m", "ais_bench.benchmark.cli.main", "--config-dir", "/mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1-pure-p/warmup-c2-rr0.000000-round-1/ais_configs", "--models", "qwen4_api", "--datasets", "qwen4_gsm8k", "--mode", "perf", "--summarizer", "default_perf", "--debug", "--num-warmups", "0", "--work-dir", "/mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1-pure-p/warmup-c2-rr0.000000-round-1/outputs/default"]
+[2026-12-19 00:32:42,510] [ais_bench] [[32mINFO[0m] Loading qwen4_api: /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1-pure-p/warmup-c2-rr0.000000-round-1/ais_configs/models/vllm_api/qwen4_api.py
+[2026-12-19 00:32:42,516] [ais_bench] [[32mINFO[0m] Loading qwen4_gsm8k: /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1-pure-p/warmup-c2-rr0.000000-round-1/ais_configs/datasets/gsm8k/qwen4_gsm8k.py
+[2026-12-19 00:32:42,518] [ais_bench] [[32mINFO[0m] Loading default_perf: /vllm-workspace/vllm-ascend/benchmark/ais_bench/benchmark/configs/./summarizers/perf/default_perf.py
+[2026-12-19 00:32:42,519] [ais_bench] [[32mINFO[0m] Current exp folder: /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1-pure-p/warmup-c2-rr0.000000-round-1/outputs/default/20261219_003234
+[2026-12-19 00:32:42,547] [ais_bench] [[32mINFO[0m] Starting inference tasks...
+[2026-12-19 00:32:42,548] [ais_bench] [[32mINFO[0m] Partitioned into 1 tasks.
+[2026-12-19 00:32:42,548] [ais_bench] [[32mINFO[0m] Merging datasets with the same model and inferencer...
+[2026-12-19 00:32:42,566] [ais_bench] [[32mINFO[0m] Launch TasksMonitor, PID: 913398, Refresh interval: 0.5, Run in background: True
+[2026-12-19 00:32:52,043] [ais_bench] [[32mINFO[0m] Debug mode, print progress directly
+[2026-12-19 00:32:52,044] [ais_bench] [[32mINFO[0m] Task [qwen4_api/gsm8k]
+[2026-12-19 00:32:52,062] [ais_bench] [[32mINFO[0m] Zero Retriever initialized, returning empty shot case for all queries
+[2026-12-19 00:32:52,063] [ais_bench] [[32mINFO[0m] Apply ice template finished
+[2026-12-19 00:32:52,064] [ais_bench] [[32mINFO[0m] Warmup size is 0, skip...
+[2026-12-19 00:32:52,064] [ais_bench] [[32mINFO[0m] Dataset needed memory size: 0.12129784 MB
+[2026-12-19 00:32:52,064] [ais_bench] [[32mINFO[0m] Memory usage check passed: 26.35% < 80% (Available: 1665.58 GB)
+[2026-12-19 00:32:52,065] [ais_bench] [[33mWARNING[0m] The request rate is below 0.1, resulting in an excessively long interval between two consecutive requests.
+[2026-12-19 00:32:52,065] [ais_bench] [[32mINFO[0m] Traffic request rate: 0.0 RPS with burstiness 0.0.
+[2026-12-19 00:32:52,065] [ais_bench] [[32mINFO[0m] Request rate (0.0) or ramp end rps (None) < 0.001, sending all requests simultaneously
+[2026-12-19 00:32:52,066] [ais_bench] [[32mINFO[0m] Debug mode, run with concurrency: 2
+[2026-12-19 00:32:52,166] [ais_bench] [[32mINFO[0m] All subprocesses have finished deserializing the first batch of data
+[2026-12-19 00:32:52,265] [ais_bench] [[32mINFO[0m] Starting progress bar Total data num: 2 Finished data num: 0 Left data num: 2
+Progress:   0%|          | 0/2 [00:00<?, ?case/s]
+[A
+POST=0 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=0 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (2.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (2.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [A
+POST=2 (0.0/s)  RECV=0 (0.0/s)  FAIL=0 (0.0/s)  FIN=0 (0.0/s)   [AProgress:  50%|█████     | 1/2 [00:11<00:11, 11.81s/case]
+POST=2 (0.0/s)  RECV=1 (1.0/s)  FAIL=0 (0.0/s)  FIN=1 (1.0/s)   [A
+POST=2 (0.0/s)  RECV=1 (1.0/s)  FAIL=0 (0.0/s)  FIN=1 (1.0/s)   [AProgress: 100%|██████████| 2/2 [00:12<00:00,  5.45s/case]
+POST=2 (0.0/s)  RECV=2 (1.0/s)  FAIL=0 (0.0/s)  FINISH=2 (1.0/s)   [A
+POST=2 (0.0/s)  RECV=2 (1.0/s)  FAIL=0 (0.0/s)  FINISH=2 (1.0/s)   [AProgress: 100%|██████████| 2/2 [00:13<00:00,  6.50s/case]
+POST=2 (0.0/s)  RECV=2 (1.0/s)  FAIL=0 (0.0/s)  FINISH=2 (1.0/s)   
+[2026-12-19 00:33:05,273] [ais_bench] [[32mINFO[0m] Api infer task time elapsed: 13.23s
+[2026-12-19 00:33:06,500] [ais_bench] [[32mINFO[0m] Inference tasks completed.
+[2026-12-19 00:33:06,501] [ais_bench] [[32mINFO[0m] Summarizing performance results...
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+Calculating performance details:   0%|          | 0/2 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/2 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/2 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/2 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/2 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/2 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/2 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/2 [00:00<?, ?it/s]Calculating performance details: 100%|██████████| 2/2 [00:00<00:00,  2.85it/s]Calculating performance details: 100%|██████████| 2/2 [00:00<00:00,  2.49it/s]Calculating performance details: 100%|██████████| 2/2 [00:00<00:00,  2.49it/s]
+/usr/local/python3.12.13/lib/python3.12/site-packages/plotly/offline/offline.py:150: UserWarning: 
+Unrecognized config options supplied: ['showLink']
+  warnings.warn(
+[2026-12-19 00:33:08,424] [ais_bench] [[32mINFO[0m] Request timeline and concurrency chart saved to /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1-pure-p/warmup-c2-rr0.000000-round-1/outputs/default/20261219_003234/performances/qwen4_api/gsm8k_plot.html
+[2026-12-19 00:33:08,424] [ais_bench] [[32mINFO[0m] The gsm8k_plot has been saved in /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1-pure-p/warmup-c2-rr0.000000-round-1/outputs/default/20261219_003234/performances/qwen4_api/gsm8k_plot.html
+[2026-12-19 00:33:08,427] [ais_bench] [[32mINFO[0m] Converting performance results for stage...
+[2026-12-19 00:33:08,427] [ais_bench] [[32mINFO[0m] Performance results conversion completed!
+[2026-12-19 00:33:08,427] [ais_bench] [[32mINFO[0m] Starting metrics calculation...
+[2026-12-19 00:33:08,429] [ais_bench] [[32mINFO[0m] Starting common metrics calculation...
+[2026-12-19 00:33:08,429] [ais_bench] [[32mINFO[0m] Adding units to metrics...
+[2026-12-19 00:33:08,429] [ais_bench] [[32mINFO[0m] Performance data calculation completed!
+[2026-12-19 00:33:08,432] [ais_bench] [[32mINFO[0m] Performance Results of task [qwen4_api/gsm8k]: 
+╒══════════════════════════╤═════════╤═══════════════════╤══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═══════════════════╤═════╕
+│ Performance Parameters   │ Stage   │ Average           │ Min              │ Max               │ Median            │ P75               │ P90               │ P99               │  N  │
+╞══════════════════════════╪═════════╪═══════════════════╪══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═══════════════════╪═════╡
+│ E2EL                     │ total   │ 12029.2 ms        │ 11853.6 ms       │ 12204.9 ms        │ 12029.2 ms        │ 12117.1 ms        │ 12169.8 ms        │ 12201.4 ms        │  2  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ TTFT                     │ total   │ 12028.6 ms        │ 11852.9 ms       │ 12204.3 ms        │ 12028.6 ms        │ 12116.5 ms        │ 12169.2 ms        │ 12200.8 ms        │  2  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ ITL                      │ total   │ 0.3 ms            │ 0.1 ms           │ 0.5 ms            │ 0.3 ms            │ 0.5 ms            │ 0.5 ms            │ 0.5 ms            │  2  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ InputTokens              │ total   │ 16384.0           │ 16384.0          │ 16384.0           │ 16384.0           │ 16384.0           │ 16384.0           │ 16384.0           │  2  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokens             │ total   │ 1.0               │ 1.0              │ 1.0               │ 1.0               │ 1.0               │ 1.0               │ 1.0               │  2  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ OutputTokenThroughput    │ total   │ 0.0831 token/s    │ 0.0819 token/s   │ 0.0844 token/s    │ 0.0831 token/s    │ 0.0838 token/s    │ 0.0841 token/s    │ 0.0843 token/s    │  2  │
+├──────────────────────────┼─────────┼───────────────────┼──────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼───────────────────┼─────┤
+│ PrefillTokenThroughput   │ total   │ 1362.3762 token/s │ 1342.475 token/s │ 1382.2775 token/s │ 1362.3762 token/s │ 1372.3268 token/s │ 1378.2972 token/s │ 1381.8794 token/s │  2  │
+╘══════════════════════════╧═════════╧═══════════════════╧══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═══════════════════╧═════╛
+╒═════════════════════════╤═════════╤═══════════════════╕
+│ Common Metric           │ Stage   │ Value             │
+╞═════════════════════════╪═════════╪═══════════════════╡
+│ Benchmark Duration      │ total   │ 12210.4048 ms     │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Requests          │ total   │ 2                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Failed Requests         │ total   │ 0                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Success Requests        │ total   │ 2                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Concurrency             │ total   │ 1.9703            │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Max Concurrency         │ total   │ 2                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Request Throughput      │ total   │ 0.1638 req/s      │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Input Tokens      │ total   │ 32768             │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Generated Tokens  │ total   │ 2                 │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Input Token Throughput  │ total   │ 2683.6129 token/s │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Output Token Throughput │ total   │ 0.1638 token/s    │
+├─────────────────────────┼─────────┼───────────────────┤
+│ Total Token Throughput  │ total   │ 2683.7767 token/s │
+╘═════════════════════════╧═════════╧═══════════════════╛
+[2026-12-19 00:33:08,436] [ais_bench] [[32mINFO[0m] Performance Result files located in /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1-pure-p/warmup-c2-rr0.000000-round-1/outputs/default/20261219_003234/performances/qwen4_api.

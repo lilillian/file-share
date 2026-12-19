@@ -1,0 +1,44 @@
+=== DATE ===
+2026-12-18T09:07:18+00:00
+=== VLLM COMMIT ===
+4cc0dd4 [CI] Fix DeepSeek-V2-Lite EPLB and >50GB DeepSeek-V4.1 Xet downloads under pod isolation (#72261)
+=== VLLM-ASCEND BASE COMMIT ===
+0a6512e73 [BugFix][v0.35.0rc] Restore MemCache and MemFabric hybrid to 1.3.1 (#26837)
+=== PR 23115 HEAD SHA ===
+0424f7931e200472fbf5bd9ca191cfd7d2990f48
+=== VLLM-ASCEND DIFF STAT ===
+ .../ops/singlecard_ops/triton/test_qwen4_exp_c8.py |   18 +-
+ .../singlecard_ops/triton/test_qwen4_exp_qsa.py    |    4 +-
+ .../triton/test_qwen4_exp_union_cache.py           |   14 +-
+ .../one_card/test_gdn_block_packed_states.py       |   20 +-
+ .../ascend_store/test_qsa_basic_pooling.py         |   51 +-
+ .../kv_p2p/test_mooncake_v2_recoverssm_cpu.py      |   21 +-
+ tests/ut/models/qwen4_exp/test_cache_reuse.py      |  109 +-
+ tests/ut/models/qwen4_exp/test_gbsa_adapter.py     |   92 +-
+ tests/ut/models/qwen4_exp/test_qsa_hnd.py          |  150 +-
+ .../models/qwen4_exp/test_unified_c8_framework.py  |  159 +-
+ tests/ut/models/test_qwen4_exp_cache_config.py     | 1705 ++++++++++++--------
+ .../ut/models/test_qwen4_exp_source_regression.py  |    2 +-
+ tests/ut/worker/test_model_runner_v2.py            |   34 +-
+ vllm_ascend/attention/mxfp_v_scale.py              |    8 +-
+ vllm_ascend/core/kv_cache_config_builder.py        |   31 +-
+ vllm_ascend/models/qwen4_exp/c8_formats.py         |   13 +-
+ vllm_ascend/models/qwen4_exp/cache_config.py       | 1064 +++---------
+ vllm_ascend/models/qwen4_exp/cache_reuse.py        |    3 +-
+ vllm_ascend/models/qwen4_exp/cpu_length_sync.py    |   10 +-
+ vllm_ascend/models/qwen4_exp/gbsa.py               |   13 +-
+ vllm_ascend/models/qwen4_exp/qsa.py                |  280 +++-
+ vllm_ascend/ops/triton/qwen4_exp/qsa.py            |   10 +-
+ vllm_ascend/ops/triton/qwen4_exp/union_cache.py    |   34 +-
+ vllm_ascend/worker/v2/attn_utils.py                |   47 +-
+ 24 files changed, 2065 insertions(+), 1827 deletions(-)
+=== PACKAGES ===
+torch: 2.13.0+cpu torch_npu: 2.13.0.post1+dev20261216 vllm: 0.35.0
+=== DRIVER & CANN ===
+UserName=HwHiAiUser
+UserGroup=HwHiAiUser
+Driver_Install_Type=full
+Driver_Install_Path_Param=/usr/local/Ascend
+Driver_Install_For_All=no
+Driver_Install_Mode=normal
+Driver_Install_Status=complete

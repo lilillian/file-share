@@ -1,0 +1,16 @@
+{
+  "model": "Qwen4-35B-A3B-W4A8C8-PLE-MXFP8",
+  "weight": "/mnt/share/weight/Qwen4-35B-A3B-W4A8C8-20261214",
+  "endpoint": "http://195.121.25.9:8110",
+  "case": "16k-1k-pure-d",
+  "input_len": 16384,
+  "output_len": 1024,
+  "data_num": 444,
+  "concurrency": 111,
+  "request_rate": 0.0,
+  "burstiness": 0,
+  "enable_thinking": false,
+  "cache_salt": "16k-1k-pure-d",
+  "model_config": "/mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-2/ais_configs/models/vllm_api/qwen4_api.py",
+  "dataset_config": "/mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-2/ais_configs/datasets/gsm8k/qwen4_gsm8k.py"
+}

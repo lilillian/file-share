@@ -1,0 +1,73 @@
+CMD: ["/usr/local/python3.12.13/bin/python3", "-m", "ais_bench.benchmark.cli.main", "--config-dir", "/mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-3/ais_configs", "--models", "qwen4_api", "--datasets", "qwen4_gsm8k", "--mode", "perf", "--summarizer", "stable_stage", "--debug", "--work-dir", "/mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-3/stable-stage", "--reuse", "20261219_002701"]
+[2026-12-19 00:28:59,550] [ais_bench] [[33mWARNING[0m] Detected --reuse in performance mode. The inference stage will be skipped, and performance metrics will be loaded from the reuse work dir.
+[2026-12-19 00:28:59,551] [ais_bench] [[32mINFO[0m] Loading qwen4_api: /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-3/ais_configs/models/vllm_api/qwen4_api.py
+[2026-12-19 00:28:59,556] [ais_bench] [[32mINFO[0m] Loading qwen4_gsm8k: /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-3/ais_configs/datasets/gsm8k/qwen4_gsm8k.py
+[2026-12-19 00:28:59,558] [ais_bench] [[32mINFO[0m] Loading stable_stage: /vllm-workspace/vllm-ascend/benchmark/ais_bench/benchmark/configs/./summarizers/perf/stable_stage.py
+[2026-12-19 00:28:59,559] [ais_bench] [[32mINFO[0m] Reusing experiements from 20261219_002701
+[2026-12-19 00:28:59,559] [ais_bench] [[32mINFO[0m] Current exp folder: /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-3/stable-stage/20261219_002701
+[2026-12-19 00:28:59,582] [ais_bench] [[32mINFO[0m] Summarizing performance results...
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details:   0%|          | 0/444 [00:00<?, ?it/s]Calculating performance details: 100%|██████████| 444/444 [00:00<00:00, 553.54it/s]Calculating performance details: 100%|██████████| 444/444 [00:00<00:00, 492.11it/s]Calculating performance details: 100%|██████████| 444/444 [00:00<00:00, 492.06it/s]
+/usr/local/python3.12.13/lib/python3.12/site-packages/plotly/offline/offline.py:150: UserWarning: 
+Unrecognized config options supplied: ['showLink']
+  warnings.warn(
+[2026-12-19 00:29:01,735] [ais_bench] [[32mINFO[0m] Request timeline and concurrency chart saved to /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-3/stable-stage/20261219_002701/performances/qwen4_api/gsm8k_plot.html
+[2026-12-19 00:29:01,736] [ais_bench] [[32mINFO[0m] The gsm8k_plot has been saved in /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-3/stable-stage/20261219_002701/performances/qwen4_api/gsm8k_plot.html
+[2026-12-19 00:29:01,739] [ais_bench] [[32mINFO[0m] Starting stable stage calculation...
+Calculating stable stage:   0%|          | 0/888 [00:00<?, ? req/s]Calculating stable stage: 100%|██████████| 888/888 [00:00<00:00, 2473135.43 req/s]
+[2026-12-19 00:29:01,741] [ais_bench] [[32mINFO[0m] Stable stage calculation completed. Start time: 15.349908, End time: 75.304363, Stable Stage Duration: 59.954455
+[2026-12-19 00:29:01,741] [ais_bench] [[32mINFO[0m] Converting performance results for stage...
+[2026-12-19 00:29:01,741] [ais_bench] [[32mINFO[0m] Performance results conversion completed!
+[2026-12-19 00:29:01,741] [ais_bench] [[32mINFO[0m] Starting metrics calculation...
+[2026-12-19 00:29:01,755] [ais_bench] [[32mINFO[0m] Starting common metrics calculation...
+[2026-12-19 00:29:01,755] [ais_bench] [[32mINFO[0m] Adding units to metrics...
+[2026-12-19 00:29:01,756] [ais_bench] [[32mINFO[0m] Performance data calculation completed!
+[2026-12-19 00:29:01,758] [ais_bench] [[32mINFO[0m] Performance Results of task [qwen4_api/gsm8k]: 
+╒══════════════════════════╤═════════╤════════════════════╤════════════════════╤════════════════════╤════════════════════╤════════════════════╤════════════════════╤════════════════════╤═════╕
+│ Performance Parameters   │ Stage   │ Average            │ Min                │ Max                │ Median             │ P75                │ P90                │ P99                │  N  │
+╞══════════════════════════╪═════════╪════════════════════╪════════════════════╪════════════════════╪════════════════════╪════════════════════╪════════════════════╪════════════════════╪═════╡
+│ E2EL                     │ stable  │ 19791.1 ms         │ 10801.5 ms         │ 26468.1 ms         │ 19459.0 ms         │ 20837.5 ms         │ 21590.5 ms         │ 24473.5 ms         │ 333 │
+├──────────────────────────┼─────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼─────┤
+│ TTFT                     │ stable  │ 807.1 ms           │ 481.1 ms           │ 1186.2 ms          │ 803.9 ms           │ 926.8 ms           │ 999.3 ms           │ 1129.4 ms          │ 333 │
+├──────────────────────────┼─────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼─────┤
+│ TPOT                     │ stable  │ 18.6 ms            │ 9.9 ms             │ 24.9 ms            │ 18.2 ms            │ 19.5 ms            │ 20.3 ms            │ 23.1 ms            │ 333 │
+├──────────────────────────┼─────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼─────┤
+│ ITL                      │ stable  │ 48.6 ms            │ 0.0 ms             │ 14362.1 ms         │ 48.9 ms            │ 50.2 ms            │ 64.5 ms            │ 87.2 ms            │ 333 │
+├──────────────────────────┼─────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼─────┤
+│ InputTokens              │ stable  │ 16384.0            │ 16384.0            │ 16384.0            │ 16384.0            │ 16384.0            │ 16384.0            │ 16384.0            │ 333 │
+├──────────────────────────┼─────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼─────┤
+│ OutputTokens             │ stable  │ 1024.0             │ 1024.0             │ 1024.0             │ 1024.0             │ 1024.0             │ 1024.0             │ 1024.0             │ 333 │
+├──────────────────────────┼─────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼─────┤
+│ OutputTokenThroughput    │ stable  │ 52.2087 token/s    │ 38.688 token/s     │ 94.8014 token/s    │ 52.6236 token/s    │ 54.1873 token/s    │ 55.3318 token/s    │ 66.5318 token/s    │ 333 │
+├──────────────────────────┼─────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼────────────────────┼─────┤
+│ PrefillTokenThroughput   │ stable  │ 21088.7361 token/s │ 13811.8999 token/s │ 34057.8901 token/s │ 20381.3373 token/s │ 23549.2381 token/s │ 26661.6904 token/s │ 33575.4287 token/s │ 333 │
+╘══════════════════════════╧═════════╧════════════════════╧════════════════════╧════════════════════╧════════════════════╧════════════════════╧════════════════════╧════════════════════╧═════╛
+╒═════════════════════════╤═════════╤════════════════════╕
+│ Common Metric           │ Stage   │ Value              │
+╞═════════════════════════╪═════════╪════════════════════╡
+│ Benchmark Duration      │ stable  │ 59954.4555 ms      │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Total Requests          │ stable  │ 333                │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Failed Requests         │ stable  │ 0                  │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Success Requests        │ stable  │ 333                │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Concurrency             │ stable  │ 109.9243           │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Max Concurrency         │ stable  │ 111                │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Request Throughput      │ stable  │ 5.5542 req/s       │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Total Input Tokens      │ stable  │ 5455872            │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Total Generated Tokens  │ stable  │ 340992             │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Input Token Throughput  │ stable  │ 91000.2761 token/s │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Output Token Throughput │ stable  │ 5687.5173 token/s  │
+├─────────────────────────┼─────────┼────────────────────┤
+│ Total Token Throughput  │ stable  │ 96687.7934 token/s │
+╘═════════════════════════╧═════════╧════════════════════╛
+[2026-12-19 00:29:01,762] [ais_bench] [[32mINFO[0m] Performance Result files located in /mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/tests/16k-1k-pure-d/formal-c111-rr0.000000-round-3/stable-stage/20261219_002701/performances/qwen4_api.

@@ -1,0 +1,11 @@
+{
+  "source": "/mnt/share/z00937753/qwen4_pr23115_a5_pd/1218/run-20261218-1710/qwen4/pr23115_8a5bf8f_final/client/GSM8K.jsonl",
+  "sha256": "fb581f0270b25988e071316835842a1c8449f4e27af6fc0f539ef270b987f9ff",
+  "shared": 0,
+  "shared_percent": 0,
+  "unique": 444,
+  "total": 444,
+  "seed": 201300,
+  "template_offset": 23,
+  "first_prompt_chat_tokens": 16384
+}
